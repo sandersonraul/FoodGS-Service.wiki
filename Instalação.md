@@ -1,5 +1,5 @@
 Documentação detalhada sobre a instalação do ambiente de desenvolvimento e suas especificidades.
-# Configuração do ambiente
+## Configuração do ambiente
 1. Baixar e instalar o python:
    * Windows: acesse a página do [python](https://www.python.org/downloads/)
    * Linux:  ```$ sudo apt-get install python3-pip```
