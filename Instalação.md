@@ -14,4 +14,4 @@ Documentação detalhada sobre a instalação do ambiente de desenvolvimento e s
    * Secret para geração do token: ```SECRET=anything```
 
 5. Para rodar o projeto é necessário executar o seguinte comando:
-   * ``` python app.py ``` 
+   * ```$ python app.py ``` 
