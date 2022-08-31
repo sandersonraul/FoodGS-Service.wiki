@@ -4,7 +4,7 @@ Documentação detalhada sobre a instalação do ambiente de desenvolvimento e s
    * Windows: acesse a página do [python](https://www.python.org/downloads/)
    * Linux:  ```$ sudo apt-get install python3-pip```
 
-2. Clonar o projeto: ``` git clone https://github.com/sandersonraul/FoodGS-Service ```
+2. Clonar o projeto: ```$ git clone https://github.com/sandersonraul/FoodGS-Service ```
 
 3. Instalar as dependências do projeto:
    *  ```$ pip install -r requirements.txt ```
