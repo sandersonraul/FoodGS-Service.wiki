@@ -1,1 +1,1 @@
-Welcome to the FoodGS-Service wiki!
+O sistema se resume a uma aplicação que visa auxiliar os estabelecimentos de restaurantes no gerenciamento de entregas. O gerenciamento das entregas é dado pela disponibilização de um serviço API, no qual empresas se cadastram no serviço e o utilizam para fazer entregas.
