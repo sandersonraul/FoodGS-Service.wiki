@@ -1,2 +1,2 @@
 ## Visão funcional  
-![](https://media.discordapp.net/attachments/970066029290074123/1014607231934812340/unknown.png)
+https://media.discordapp.net/attachments/951996517781221416/1014871645996994570/FoodGS_3.png?width=1440&height=580
